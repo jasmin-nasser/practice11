@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Lab 11 home practice
 
 Implement the two-tier cache and the learned index described in
@@ -19,3 +20,6 @@ The tests fail while the starter is unfinished. When they pass, run the benchmar
 
 Add your own tests and results report as described in the assignment. Do not edit the public
 tests.
+=======
+# practice11
+>>>>>>> ec693437afff574431c81cc28185411e2c03b04d
